@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-12-abba-ki-seekh",
+ "slides": [
+  {
+   "kicker": "Abba ki seekh",
+   "lines": [
+    "Some lessons",
+    "*never leave us.*"
+   ],
+   "headline_size": 88
+  },
+  {
+   "kicker": "Pehli seekh",
+   "lines": [
+    "Wake up early.",
+    "*Work hard.*"
+   ],
+   "body": [
+    "Subah jaldi uthna, mehnat se kaam karna."
+   ]
+  },
+  {
+   "kicker": "Doosri seekh",
+   "lines": [
+    "Stay honest,",
+    "*even when it's hard.*"
+   ],
+   "body": [
+    "Haq ki kamaai mein hi barkat hai."
+   ]
+  },
+  {
+   "kicker": "Teesri seekh",
+   "lines": [
+    "Never forget",
+    "*where you're from.*"
+   ],
+   "body": [
+    "Bade bano, lekin zameen se jude raho."
+   ]
+  },
+  {
+   "kicker": "Aaj, pardes mein",
+   "lines": [
+    "Far from home,",
+    "*his words guide us.*"
+   ],
+   "body": [
+    "Har mushkil mein unki awaaz yaad aati hai."
+   ]
+  },
+  {
+   "kicker": "Ab hamari baari",
+   "lines": [
+    "His lessons.",
+    "*Our responsibility.*"
+   ],
+   "body": [
+    "Yeh seekh agli peedhi tak pahunchayein."
+   ],
+   "cta": "kokaniconnect.com"
+  }
+ ]
+}
