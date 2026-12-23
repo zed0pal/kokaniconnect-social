@@ -1,0 +1,11 @@
+{
+ "id": "2027-01-09-nani-ka-ghar",
+ "slides": [
+  {"kicker": "Bachpan ki chhuttiyan", "lines": ["Remember", "*Nani's house?*"], "headline_size": 88},
+  {"kicker": "Chhutti shuru", "lines": ["The bus leaves", "*towards Kokan.*"], "body": ["Khidki ke bahar naariyal ke ped, aur dil mein khushi."]},
+  {"kicker": "Aangan", "lines": ["Mangoes from", "*the backyard tree.*"], "body": ["Kuen ka thanda paani. Cousins ka shor. Dopahar kabhi khatam nahi hoti thi."]},
+  {"kicker": "Nani", "lines": ["\"Thoda aur", "*kha lo, beta.\"*"], "body": ["Har nivaale mein pyaar aur duaa."]},
+  {"kicker": "Aaj", "lines": ["A different city.", "*The same memories.*"], "body": ["Woh aangan aaj bhi dil mein basa hai."]},
+  {"kicker": "Kokani Connect", "lines": ["Some homes", "*live in us forever.*"], "body": ["Jahan bhi hon, Kokan saath hai."], "cta": "kokaniconnect.com"}
+ ]
+}

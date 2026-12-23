@@ -1,0 +1,12 @@
+{
+ "id": "2027-01-07-sehat-bhi-kamaai",
+ "slides": [
+  {"kicker": "Pardes mein sehat", "lines": ["Your health is", "*your real wealth.*"], "body": ["Ghar walon ke liye kamaate hain. Apna khayal rakhna bhi zaroori hai."], "footer": "swipe"},
+  {"kicker": "Aadat 1", "lines": ["Drink", "*enough water.*"], "body": ["Bahar garmi, andar AC. Body ko dono mein paani chahiye. Bottle saath rakhiye."]},
+  {"kicker": "Aadat 2", "lines": ["Protect", "*your sleep.*"], "body": ["Lambi shift ke baad phone kam, neend poori. Thaka dimaag galtiyaan karta hai."]},
+  {"kicker": "Aadat 3", "lines": ["*Walk*", "every day."], "body": ["Gym zaroori nahi. Shaam ki ek chhoti si walk bhi bahut faayda deti hai."]},
+  {"kicker": "Aadat 4", "lines": ["Eat *home-style*", "food more often."], "body": ["Roz bahar ka khana jeb aur sehat, dono pe bhaari. Doston ke saath mil kar pakaiye."]},
+  {"kicker": "Aadat 5", "lines": ["Get a", "*regular check-up.*"], "body": ["Koi takleef na ho tab bhi. Waqt pe pata chale toh ilaaj aasaan hota hai."]},
+  {"kicker": "Kokani Connect", "lines": ["Kamaai bhi,", "*sehat bhi.*"], "body": ["Ghar wale aapka intezaar kar rahe hain. Apna khayal rakhiye."], "cta": "kokaniconnect.com"}
+ ]
+}
