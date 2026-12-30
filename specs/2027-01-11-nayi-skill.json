@@ -1,0 +1,12 @@
+{
+ "id": "2027-01-11-nayi-skill",
+ "slides": [
+  {"kicker": "Naya saal", "lines": ["2027:", "one new year,", "*one new skill.*"], "body": ["Badi resolution nahi. Bas ek skill, poore saal."], "footer": "swipe"},
+  {"kicker": "Step 1", "lines": ["Pick *one*", "skill only."], "body": ["Excel, English speaking, driving, design. Jo aapke kaam ya agle job mein madad kare."]},
+  {"kicker": "Step 2", "lines": ["Just *15 minutes*", "a day."], "body": ["Shift ke baad ya Friday ki subah. Roz thoda, ek din bahut se behtar."]},
+  {"kicker": "Step 3", "lines": ["Learn by", "*doing.*"], "body": ["Sirf videos mat dekhiye. Jo seekha, usi din practice kijiye."]},
+  {"kicker": "Step 4", "lines": ["*Teach* it", "to someone."], "body": ["Kisi dost ya roommate ko samjhaiye. Samjhane se apni samajh pakki hoti hai."]},
+  {"kicker": "Step 5", "lines": ["Track your", "*progress.*"], "body": ["Mahine ke end mein likhiye: kya seekha, aage kya. Chhoti jeet bhi jeet hai."]},
+  {"kicker": "Kokani Connect", "lines": ["Small steps.", "*Big change.*"], "body": ["Save kijiye aur us dost ko bhejiye jo is saal kuch naya seekhna chahta hai."], "cta": "kokaniconnect.com"}
+ ]
+}
